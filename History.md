@@ -1,3 +1,21 @@
+# 0.8.1 / 2026-12-10
+
+* Dependencies
+  * chore(deps): update dependency eslint-plugin-vue to v10.13.0 (#232)
+  * chore(deps): update dependency eslint to v10.16.0 (#231)
+  * chore(deps): update dependency globals to v17.15.0 (#235)
+  * chore(deps): update dependency vue-eslint-parser to v10.5.1 (#234)
+  * chore(deps): update ghcr.io/luzifer-docker/pnpm docker tag to v11.29.0 (#228)
+  * chore(deps): update golang docker tag to v1.27.4 (#220)
+  * chore(deps): update go toolchain directive to v1.27.4 [security] (#216)
+  * chore(deps): update typescript-eslint monorepo to v8.74.0 (#229)
+  * chore(sec): update transitive dependencies
+  * fix(deps): update dependency bootstrap to v5.3.9 (#221)
+  * fix(deps): update dependency vue-router to v5.6.1 (#233)
+  * fix(deps): update dependency vue to v3.5.47 (#236)
+  * fix(deps): update module github.com/luzifer/go_helpers/http to v0.12.12 (#210)
+  * fix(deps): update module github.com/luzifer/rconfig/v2 to v2.6.3 (#211)
+
 # 0.8.0 / 2026-10-25
 
 * Improvements
