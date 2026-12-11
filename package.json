@@ -25,7 +25,7 @@
     "@fortawesome/fontawesome-free": "7.3.1",
     "bootstrap": "5.3.9",
     "vue": "3.5.47",
-    "vue-router": "5.6.1",
+    "vue-router": "5.7.0",
     "vue3-shortkey": "4.0.0"
   }
 }
